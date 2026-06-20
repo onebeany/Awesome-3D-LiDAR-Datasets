@@ -72,7 +72,7 @@ The table below summarizes the details of each dataset:
 |[STU dataset](https://vision.rwth-aachen.de/stu-dataset)|2025|Single|128 CH (Unknown)|No|Seg|Small|
 |[REHEARSE-3D](https://sporsho.github.io/REHEARSE3D)|2025|Multi|OS-128|MEMS (256CH)|Seg|Small|
 |[CNS dataset](https://github.com/Hyunho111/CNS_dataset)|2025|Single|CARLA Simultaed LiDAR|No|PR|Large|
-
+|[GrandTour Dataset](https://grand-tour.leggedrobotics.com/)|2026|Multi|1x Hesai XT-32, 1x Velodyne VLP-16|1x Livox Mid-360|Odom, Loc|Large|
 
 ## Datasets
 ### [Ford Campus](https://robots.engin.umich.edu/SoftwareData/InfoFord)
@@ -684,3 +684,14 @@ We collect 187 minutes and 75.4 kilometers of data. State-of-the-art SLAM method
 - **System**: CARLA simulator (Vehicle) 
 - **Publication**: ICIP  
 - **Abstract**: SynthmanticLiDAR is a synthetic dataset for LiDAR semantic segmentation, designed to bridge the gap between real and synthetic data. It is generated using a modified CARLA simulator with improved class labels, adjusted object distributions, and enhanced realism to align better with real-world datasets like SemanticKITTI. The dataset consists of 48,000 scans across 8 sequences and provides 30 semantic classes, including vehicles, pedestrians, and urban structures. SynthmanticLiDAR is evaluated using state-of-the-art segmentation models, demonstrating its effectiveness for pre-training and domain adaptation in real-world LiDAR perception tasks. The dataset and simulation tools are publicly available.  
+
+---
+
+### [GrandTour Dataset](https://grand-tour.leggedrobotics.com/)
+- **Year**: 2026
+- **Sensor**: 3x LiDAR (Hesai XT-32, Velodyne VLP-16, Livox Mid-360), 10x RGB cameras, 1x ZED2i stereo RGB-D camera, 6x Intel RealSense D435i depth cameras, 8x IMUs, NovAtel SPAN CPT7 GNSS/INS, Leica MS60 total station with modified AP20 and mini-prism, 12x ANYmal joint encoders
+- **Objective**: Odometry, Localization
+- **Environment**: Indoor and Outdoor (Urban, Industrial, Forest, Alpine)
+- **System**: Legged Robot (ANYbotics ANYmal-D)
+- **Publication**: arXiv (Submitted to IJRR)
+- **Abstract**: Accurate state estimation and multi-modal perception are prerequisites for autonomous legged robots in complex, large-scale environments. To date, no large-scale public legged-robot dataset captures the real-world conditions needed to develop and benchmark algorithms for legged-robot state estimation, perception, and navigation. To address this, we introduce the GrandTour dataset, a multi-modal legged-robotics dataset collected across challenging outdoor and indoor environments, featuring an ANYbotics ANYmal-D quadruped equipped with the Boxi multi-modal sensor payload. GrandTour spans a broad range of environments and operational scenarios across distinct test sites, ranging from alpine scenery and forests to demolished buildings and urban areas, and covers a wide variation in scale, complexity, illumination, and weather conditions. The dataset provides time-synchronized sensor data from spinning LiDARs, multiple RGB cameras with complementary characteristics, proprioceptive sensors, and stereo depth cameras. Moreover, it includes high-precision ground-truth trajectories from satellite-based RTK-GNSS and a Leica Geosystems total station. This dataset supports research in SLAM, high-precision state estimation, and multi-modal learning, enabling rigorous evaluation and development of new approaches to sensor fusion in legged robotic systems. With its extensive scope, GrandTour represents the largest open-access legged-robotics dataset to date. The dataset is available at https://grand-tour.leggedrobotics.com, on HuggingFace (ROS-independent), and in ROS formats, along with tools and demo resources.
